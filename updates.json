@@ -53,5 +53,26 @@
       "Menu e HUD come una pagina di manga"
     ],
     "date": "2026-12-05T15:00:47.244Z"
+  },
+  "qlux": {
+    "version": "1.4.0",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/qlux/QluxPersonalMod-1.4.0.jar.bin",
+    "sha256": "2e4ece497f7f016c1038abe80b6f33ab4d20fb9b12a563ca461e27499d8d5065",
+    "enc": true,
+    "pc": true,
+    "changes": [
+      "Inspect con V rifatto: 4 animazioni fluide che non escono piu' dallo schermo",
+      "Colore delle armi personalizzabile: Weapons > Colors (Custom o Rainbow)",
+      "L'arma in mano respira e si muove sempre",
+      "Aggiornamenti automatici protetti: il file e' criptato e funziona solo con la tua key o licenza",
+      "Mod rifatta da zero solo per te: menu, HUD e benvenuto nuovi in stile della tua skin",
+      "60 kunai dettagliati tutti diversi di forma (niente ricolorazioni)",
+      "8 kunai animati con mini kunai in orbita, anello d'energia e scintille",
+      "Tutte le armi girano quando colpisci, i kunai brillano",
+      "Il tuo personaggio piu' dettagliato che saluta nel cielo e nel benvenuto",
+      "Cieli, mantelli, blocchi, suoni e mirini tutti nuovi",
+      "Niente piu' roba copiata da LunarStore o dalla Qlux clienti"
+    ],
+    "date": "2026-12-05T15:01:16.123Z"
   }
 }
