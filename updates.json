@@ -61,12 +61,14 @@
     "date": "2026-12-05T15:25:09.210Z"
   },
   "qlux": {
-    "version": "1.4.1",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/qlux/QluxPersonalMod-1.4.1.jar.bin",
-    "sha256": "72a101217681091e4d229922641f1e4bb2e0d959e7e88bec8eff1c5b7975f3c5",
+    "version": "1.4.2",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/qlux/QluxPersonalMod-1.4.2.jar.bin",
+    "sha256": "f2f2f7d05411a96aaa96624353d2e911cf2087a844e4ec5cd1019f5d3f574886",
     "enc": true,
     "pc": true,
     "changes": [
+      "Fix: niente piu' crash quando apri la sezione Blocks del menu sui server",
+      "Fix: niente piu' crash 'Already building' (protezione anti-crash grafica)",
       "Pet buffi nuovi: Toast, Papera di gomma con gli occhiali, Pizza, Ciambella, Re Patata e Calzino",
       "Cappelli buffi nuovi: Uovo fritto, Cono stradale, Cappello da chef, Pentola e Buccia di banana",
       "Inspect con V rifatto: 4 animazioni fluide che non escono piu' dallo schermo",
@@ -81,6 +83,6 @@
       "Cieli, mantelli, blocchi, suoni e mirini tutti nuovi",
       "Niente piu' roba copiata da LunarStore o dalla Qlux clienti"
     ],
-    "date": "2026-12-05T15:25:36.342Z"
+    "date": "2026-12-05T15:52:24.087Z"
   }
 }
