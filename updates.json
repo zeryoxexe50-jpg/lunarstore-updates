@@ -32,12 +32,14 @@
     "date": "2026-12-05T15:51:30.575Z"
   },
   "sasi": {
-    "version": "2.3.1",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/sasi/Sasikj11Mod-2.3.1.jar.bin",
-    "sha256": "e8138c9ffe10dd7fa96bf0fc3630c0c32deae1a4f663ddd34e01cc38ad82b8e6",
+    "version": "2.3.2",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/sasi/Sasikj11Mod-2.3.2.jar.bin",
+    "sha256": "9e3367ec855643d5024431ad0bbf0d2c53f025deac78be37699885428cb86993",
     "enc": true,
     "pc": true,
     "changes": [
+      "Fix: niente piu' crash quando apri la sezione Blocks del menu sui server",
+      "Fix: niente piu' crash 'Already building' (protezione anti-crash grafica)",
       "Pet buffi nuovi: Toast, Papera di gomma con gli occhiali, Pizza, Ciambella, Re Patata e Calzino",
       "Cappelli buffi nuovi: Uovo fritto, Cono stradale, Cappello da chef, Pentola e Buccia di banana",
       "Ora 200 di tutto: effetti colpo, uccisione, atterraggio, aure e particelle nuovi (fusioni di due disegni, non ricolorazioni)",
@@ -58,7 +60,7 @@
       "Sciabole, ancore e tridenti da avventuriero",
       "Menu e HUD come una pagina di manga"
     ],
-    "date": "2026-12-05T15:25:09.210Z"
+    "date": "2026-12-05T15:52:43.113Z"
   },
   "qlux": {
     "version": "1.4.2",
