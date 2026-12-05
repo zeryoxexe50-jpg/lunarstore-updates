@@ -30,12 +30,14 @@
     "date": "2026-12-05T15:24:29.716Z"
   },
   "sasi": {
-    "version": "2.3.0",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/sasi/Sasikj11Mod-2.3.0.jar.bin",
-    "sha256": "78ae12b0486a60c658b6249e6b2f088d45ce1387291417046718344561aaa274",
+    "version": "2.3.1",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/sasi/Sasikj11Mod-2.3.1.jar.bin",
+    "sha256": "e8138c9ffe10dd7fa96bf0fc3630c0c32deae1a4f663ddd34e01cc38ad82b8e6",
     "enc": true,
     "pc": true,
     "changes": [
+      "Pet buffi nuovi: Toast, Papera di gomma con gli occhiali, Pizza, Ciambella, Re Patata e Calzino",
+      "Cappelli buffi nuovi: Uovo fritto, Cono stradale, Cappello da chef, Pentola e Buccia di banana",
       "Ora 200 di tutto: effetti colpo, uccisione, atterraggio, aure e particelle nuovi (fusioni di due disegni, non ricolorazioni)",
       "Cieli nuovi anche NON anime: paesaggi, spazio, aurore e citta', in totale 200",
       "Colore delle armi personalizzabile: Weapons > Colors (Custom o Rainbow)",
@@ -54,7 +56,7 @@
       "Sciabole, ancore e tridenti da avventuriero",
       "Menu e HUD come una pagina di manga"
     ],
-    "date": "2026-12-05T15:00:47.244Z"
+    "date": "2026-12-05T15:25:09.210Z"
   },
   "qlux": {
     "version": "1.4.0",
