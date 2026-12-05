@@ -1,11 +1,21 @@
 {
   "x1x4": {
-    "version": "2.3.3",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/x1x4/X1x4Mod-2.3.3.jar.bin",
-    "sha256": "fa02f6081cf744f452800336ace356c2579477a4f3bf4454306936aca236607b",
+    "version": "2.4.0",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/x1x4/X1x4Mod-2.4.0.jar.bin",
+    "sha256": "dc743db8b9a6005a162b377b2c28c50262b890a1cae356640f607a210b7f04fa",
     "enc": true,
     "pc": true,
+    "tipo": "patch",
+    "nuove": 8,
     "changes": [
+      "Mani 3D: 24 guanti e braccia (Demon Gauntlet, Bone Claw, Shadow Flame, Knight Plate, Crimson Bandage, Void Crystal, Hellfire Fist, Chain Bind) con le armi e a mano vuota",
+      "58 kunai nuovi: 36 tutti diversi, 10 animati e 12 coppie da tenere in tutte e due le mani",
+      "Benvenuto nuovo: crepe, cerchio di rune, occhi del demone, fiamme e schede animate",
+      "6 cieli nuovi: Hell Gate, Blood Rain, Crimson Aurora, Demon Eyes, Chain Void, Inferno Ocean",
+      "Bordo del blocco animato (12 stili), fuoco basso, poca vita con battito del cuore",
+      "Serie di uccisioni: DOUBLE KILL, TRIPLE KILL, DEMON RAMPAGE...",
+      "CPS dal vivo con grafico e record, allenamento click con bersagli, metronomo e impulso sul mirino",
+      "Autoclicker con combinazione segreta (solo nei tuoi mondi singleplayer/LAN)",
       "Fix: gli effetti fusione (colpo, uccisione, atterraggio, aure, particelle) e i cieli non anime ora ci sono davvero",
       "Fix: esattamente 200 stili in ogni sezione",
       "Fix: le impostazioni vecchie o rovinate si riparano da sole (niente piu' crash da stili che non esistono)",
@@ -34,7 +44,7 @@
       "Spadoni demoniaci, lame spezzate e falci demoniache",
       "Menu e HUD demoniaci con rune e fiamme nere"
     ],
-    "date": "2026-12-05T17:19:45.342Z"
+    "date": "2026-12-05T19:33:59.072Z"
   },
   "sasi": {
     "version": "2.4.0",
