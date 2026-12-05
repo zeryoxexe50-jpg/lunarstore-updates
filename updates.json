@@ -1,0 +1,30 @@
+{
+  "x1x4": {
+    "version": "2.3.0",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/x1x4/X1x4Mod-2.3.0.jar.bin",
+    "sha256": "16f312780b78994dc589b9e9396f5ffb60454e6d680ae373d077e94cc40e695f",
+    "enc": true,
+    "pc": true,
+    "changes": [
+      "Ora 200 di tutto: effetti colpo, uccisione, atterraggio, aure e particelle nuovi (fusioni di due disegni, non ricolorazioni)",
+      "Cieli nuovi anche NON anime: paesaggi, spazio, aurore e citta', in totale 200",
+      "Colore delle armi personalizzabile: Weapons > Colors (Custom o Rainbow)",
+      "Piu' di 80 armi nuove con forme mai usate",
+      "Inspect con V rifatto: 4 animazioni fluide che non escono piu' dallo schermo",
+      "L'arma in mano respira e si muove sempre",
+      "Nuova spada firma X1X4 ABYSSAL EDGE: fiamma nera e viola nella lama, rune che si accendono, aura che gira",
+      "Cavaliere demone piu' dettagliato e animato",
+      "Aggiornamenti automatici protetti: il file e' criptato e funziona solo con la tua key o licenza",
+      "Tutto rifatto da zero in stile anime: menu, HUD, cieli, mantelli, suoni e mirini",
+      "Nuovo personaggio originale che ti saluta nel cielo e nel benvenuto",
+      "Nuovo mini pet animato del personaggio",
+      "100 armi 3D: tutte le spade brillano e girano quando colpisci",
+      "Cieli anime nuovi con forme diverse, niente piu' cieli di Lunar o Qlux",
+      "Suoni nuovi per colpi, uccisioni e menu",
+      "100 mirini anime nuovi con contorno d'inchiostro",
+      "Spadoni demoniaci, lame spezzate e falci demoniache",
+      "Menu e HUD demoniaci con rune e fiamme nere"
+    ],
+    "date": "2026-12-05T15:00:14.503Z"
+  }
+}
