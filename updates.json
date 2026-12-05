@@ -37,12 +37,18 @@
     "date": "2026-12-05T17:19:45.342Z"
   },
   "sasi": {
-    "version": "2.3.3",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/sasi/Sasikj11Mod-2.3.3.jar.bin",
-    "sha256": "61c65c4a1a57f294259d8215b064772f7eb378040a9e7fba4aa56dbaa370f517",
+    "version": "2.4.0",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/sasi/Sasikj11Mod-2.4.0.jar.bin",
+    "sha256": "5c4b8d67077fb2cc33489e2803aaef8e6c2ad2394060e9729efdb81e32e37558",
     "enc": true,
     "pc": true,
+    "tipo": "fix",
+    "nuove": 4,
     "changes": [
+      "Fix spade: quando pari col tasto destro (anche block-hit) le armi 3D non vanno piu' storte o a meta' schermo: nuova posa di guardia",
+      "Mani 3D: 24 guanti e braccia (Hero Gauntlet, Coral Claw, Spirit Flame, Paladin Plate...) in 3 colori, della misura giusta",
+      "Le armi buttate per terra si vedono bene (prima sembravano bastoncini)",
+      "Fix: gli effetti sulla lama seguono l'arma anche quando pari",
       "Fix: gli effetti fusione (colpo, uccisione, atterraggio, aure, particelle) e i cieli non anime ora ci sono davvero",
       "Fix: esattamente 200 stili in ogni sezione",
       "Fix: le impostazioni vecchie o rovinate si riparano da sole (niente piu' crash da stili che non esistono)",
@@ -70,7 +76,7 @@
       "Sciabole, ancore e tridenti da avventuriero",
       "Menu e HUD come una pagina di manga"
     ],
-    "date": "2026-12-05T17:20:24.152Z"
+    "date": "2026-12-05T19:33:39.497Z"
   },
   "qlux": {
     "version": "1.4.3",
