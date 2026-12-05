@@ -1,11 +1,13 @@
 {
   "x1x4": {
-    "version": "2.3.0",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/x1x4/X1x4Mod-2.3.0.jar.bin",
-    "sha256": "16f312780b78994dc589b9e9396f5ffb60454e6d680ae373d077e94cc40e695f",
+    "version": "2.3.1",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/x1x4/X1x4Mod-2.3.1.jar.bin",
+    "sha256": "c339a86d80478718172f1736f65b6abac11119f099f9fbdb44027ce146acbc56",
     "enc": true,
     "pc": true,
     "changes": [
+      "Pet buffi nuovi: Toast, Papera di gomma con gli occhiali, Pizza, Ciambella, Re Patata e Calzino",
+      "Cappelli buffi nuovi: Uovo fritto, Cono stradale, Cappello da chef, Pentola e Buccia di banana",
       "Ora 200 di tutto: effetti colpo, uccisione, atterraggio, aure e particelle nuovi (fusioni di due disegni, non ricolorazioni)",
       "Cieli nuovi anche NON anime: paesaggi, spazio, aurore e citta', in totale 200",
       "Colore delle armi personalizzabile: Weapons > Colors (Custom o Rainbow)",
@@ -25,7 +27,7 @@
       "Spadoni demoniaci, lame spezzate e falci demoniache",
       "Menu e HUD demoniaci con rune e fiamme nere"
     ],
-    "date": "2026-12-05T15:00:14.503Z"
+    "date": "2026-12-05T15:24:29.716Z"
   },
   "sasi": {
     "version": "2.3.0",
