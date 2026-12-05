@@ -37,12 +37,17 @@
     "date": "2026-12-05T17:19:45.342Z"
   },
   "sasi": {
-    "version": "2.3.2",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/sasi/Sasikj11Mod-2.3.2.jar.bin",
-    "sha256": "9e3367ec855643d5024431ad0bbf0d2c53f025deac78be37699885428cb86993",
+    "version": "2.3.3",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/sasi/Sasikj11Mod-2.3.3.jar.bin",
+    "sha256": "61c65c4a1a57f294259d8215b064772f7eb378040a9e7fba4aa56dbaa370f517",
     "enc": true,
     "pc": true,
     "changes": [
+      "Fix: gli effetti fusione (colpo, uccisione, atterraggio, aure, particelle) e i cieli non anime ora ci sono davvero",
+      "Fix: esattamente 200 stili in ogni sezione",
+      "Fix: le impostazioni vecchie o rovinate si riparano da sole (niente piu' crash da stili che non esistono)",
+      "Fix: i blocchi di lusso non disturbano piu' il caricamento del mondo (niente crash sui server)",
+      "Fix: aggiornamento automatico piu' sicuro",
       "Fix: niente piu' crash quando apri la sezione Blocks del menu sui server",
       "Fix: niente piu' crash 'Already building' (protezione anti-crash grafica)",
       "Pet buffi nuovi: Toast, Papera di gomma con gli occhiali, Pizza, Ciambella, Re Patata e Calzino",
@@ -65,7 +70,7 @@
       "Sciabole, ancore e tridenti da avventuriero",
       "Menu e HUD come una pagina di manga"
     ],
-    "date": "2026-12-05T15:52:43.113Z"
+    "date": "2026-12-05T17:20:24.152Z"
   },
   "qlux": {
     "version": "1.4.2",
