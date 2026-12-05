@@ -1,11 +1,16 @@
 {
   "x1x4": {
-    "version": "2.3.2",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/x1x4/X1x4Mod-2.3.2.jar.bin",
-    "sha256": "a86ee3b684e75fc93beb7fe1bf8299083bd6dc2a2dba4a36fd33db0bb7702a9e",
+    "version": "2.3.3",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/x1x4/X1x4Mod-2.3.3.jar.bin",
+    "sha256": "fa02f6081cf744f452800336ace356c2579477a4f3bf4454306936aca236607b",
     "enc": true,
     "pc": true,
     "changes": [
+      "Fix: gli effetti fusione (colpo, uccisione, atterraggio, aure, particelle) e i cieli non anime ora ci sono davvero",
+      "Fix: esattamente 200 stili in ogni sezione",
+      "Fix: le impostazioni vecchie o rovinate si riparano da sole (niente piu' crash da stili che non esistono)",
+      "Fix: i blocchi di lusso non disturbano piu' il caricamento del mondo (niente crash sui server)",
+      "Fix: aggiornamento automatico piu' sicuro",
       "Fix: niente piu' crash quando apri la sezione Blocks del menu sui server",
       "Fix: niente piu' crash 'Already building' (protezione anti-crash grafica)",
       "Pet buffi nuovi: Toast, Papera di gomma con gli occhiali, Pizza, Ciambella, Re Patata e Calzino",
@@ -29,7 +34,7 @@
       "Spadoni demoniaci, lame spezzate e falci demoniache",
       "Menu e HUD demoniaci con rune e fiamme nere"
     ],
-    "date": "2026-12-05T15:51:30.575Z"
+    "date": "2026-12-05T17:19:45.342Z"
   },
   "sasi": {
     "version": "2.3.2",
