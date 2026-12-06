@@ -1,13 +1,25 @@
 {
   "x1x4": {
-    "version": "2.4.0",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/x1x4/X1x4Mod-2.4.0.jar.bin",
-    "sha256": "dc743db8b9a6005a162b377b2c28c50262b890a1cae356640f607a210b7f04fa",
+    "version": "2.5.0",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/x1x4/X1x4Mod-2.5.0.jar.bin",
+    "sha256": "238d5106e4029b3ce9a391358b1f80cbb8ceae519c09442fb748f4e06d75fe20",
     "enc": true,
     "pc": true,
     "tipo": "patch",
-    "nuove": 8,
+    "nuove": 12,
     "changes": [
+      "Fendenti anime sullo schermo a ogni colpo: 12 stili (mezzaluna, croce, artigli, inchiostro, fulmine, fuoco, sakura, glitch...)",
+      "Scritte dei manga sopra chi colpisci: BAM!, scritte giapponesi, kanji d'inchiostro, GOGOGO... (10 stili)",
+      "Kill Cam: vignetta K.O., linee di velocita', sigillo del demone, schermo da film (6 stili)",
+      "Hotbar rifatta (8 stili) e barre di vita, fame, armatura ed esperienza animate con i numeri (6 stili)",
+      "Menu principale di Minecraft e menu di pausa demoniaci con il cielo animato (8 sfondi)",
+      "Transizioni quando apri inventario e casse + sfondo animato dietro (6 stili)",
+      "60 katane nuove: 36 con forme mai viste (lama doppia, cava, a frammenti, dorso dentato, a zanna...), 12 animate e 12 coppie da tenere in due mani",
+      "6 cieli nuovi: Black Hole, Blood Moon Eclipse, Shattered Sky, Demon Castle, Lava Rivers, Spirit Lanterns",
+      "Fix spade: quando pari col tasto destro (anche block-hit) le armi 3D hanno una posa di guardia vera",
+      "Mani 3D piu' piccole e attillate",
+      "Le armi buttate per terra si vedono bene",
+      "Tolto l'allenamento dei click (restano grafico CPS e record)",
       "Mani 3D: 24 guanti e braccia (Demon Gauntlet, Bone Claw, Shadow Flame, Knight Plate, Crimson Bandage, Void Crystal, Hellfire Fist, Chain Bind) con le armi e a mano vuota",
       "58 kunai nuovi: 36 tutti diversi, 10 animati e 12 coppie da tenere in tutte e due le mani",
       "Benvenuto nuovo: crepe, cerchio di rune, occhi del demone, fiamme e schede animate",
@@ -44,7 +56,7 @@
       "Spadoni demoniaci, lame spezzate e falci demoniache",
       "Menu e HUD demoniaci con rune e fiamme nere"
     ],
-    "date": "2026-12-05T19:33:59.072Z"
+    "date": "2026-12-06T00:33:12.592Z"
   },
   "sasi": {
     "version": "2.4.0",
