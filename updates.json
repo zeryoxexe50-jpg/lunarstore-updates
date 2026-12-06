@@ -1,13 +1,25 @@
 {
   "x1x4": {
-    "version": "2.5.0",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/x1x4/X1x4Mod-2.5.0.jar.bin",
-    "sha256": "238d5106e4029b3ce9a391358b1f80cbb8ceae519c09442fb748f4e06d75fe20",
+    "version": "10.0.0",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/x1x4/X1x4Mod-10.0.0.jar.bin",
+    "sha256": "9747fc7f5d53c188e31a12fa2510adaecdf0cbb6f4178419979ac296c15faf1f",
     "enc": true,
     "pc": true,
     "tipo": "patch",
     "nuove": 12,
     "changes": [
+      "X1X4 10 FINAL EDITION: tutto rifatto come nel video (lame, mani, animazioni, cielo, menu e HUD)",
+      "Lame Gemelle: 12 lame curve da tenere una per mano, viola e rosa con il damasco che scorre e il bordo al neon (come nel video)",
+      "Animazioni nuove: fendenti alternati destra/sinistra e al terzo colpo la croce a X con tutte e due le lame",
+      "Inspect con V delle lame: braccia su, lame punta contro punta, poi in verticale e rovesciate",
+      "Mani 3D nuove: anello di energia al polso (Energy Ring e Twin Halo) con il bagliore al neon, si vede la tua skin",
+      "Cielo del video: nero, stelle e vene al neon che scorrono (Neon Veins) + Violet Veins, Neon Storm e Vein Nebula",
+      "Menu della mod rinato: il cielo al neon dentro al menu, titolo FINAL EDITION, barra laterale nuova, griglia piu' grande",
+      "Menu principale e di pausa con il cielo al neon",
+      "HUD pulito di default: watermark, info, keystrokes, CPS e combo spenti (si riaccendono dal menu)",
+      "Fix archi: quando carichi il colpo non esce piu' l'arco normale e a riposo si vede bene",
+      "Fix: animazioni di spade, asce, falci, kunai, aste, picconi e archi rifatte e controllate in gioco",
+      "Schermata SCONFITTA! quando muori e catene viola sul bersaglio",
       "Fendenti anime sullo schermo a ogni colpo: 12 stili (mezzaluna, croce, artigli, inchiostro, fulmine, fuoco, sakura, glitch...)",
       "Scritte dei manga sopra chi colpisci: BAM!, scritte giapponesi, kanji d'inchiostro, GOGOGO... (10 stili)",
       "Kill Cam: vignetta K.O., linee di velocita', sigillo del demone, schermo da film (6 stili)",
@@ -56,7 +68,7 @@
       "Spadoni demoniaci, lame spezzate e falci demoniache",
       "Menu e HUD demoniaci con rune e fiamme nere"
     ],
-    "date": "2026-12-06T00:33:12.592Z"
+    "date": "2026-12-06T02:25:22.316Z"
   },
   "sasi": {
     "version": "2.4.0",
