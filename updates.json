@@ -90,14 +90,15 @@
     "date": "2026-12-12T10:24:05.274Z"
   },
   "sasi": {
-    "version": "2.4.0",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/sasi/Sasikj11Mod-2.4.0.jar.bin",
-    "sha256": "5c4b8d67077fb2cc33489e2803aaef8e6c2ad2394060e9729efdb81e32e37558",
+    "version": "2.4.1",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/sasi/Sasikj11Mod-2.4.1.jar.bin",
+    "sha256": "a3cb179c5f3755362a1c134041e792eed3636bff6f3db7f7d5c03afcaa6de098",
     "enc": true,
     "pc": true,
     "tipo": "fix",
-    "nuove": 4,
+    "nuove": 1,
     "changes": [
+      "Sicurezza: la key si puo' chiudere e cambiare dall'owner in qualsiasi momento (vale subito su tutti i PC)",
       "Fix spade: quando pari col tasto destro (anche block-hit) le armi 3D non vanno piu' storte o a meta' schermo: nuova posa di guardia",
       "Mani 3D: 24 guanti e braccia (Hero Gauntlet, Coral Claw, Spirit Flame, Paladin Plate...) in 3 colori, della misura giusta",
       "Le armi buttate per terra si vedono bene (prima sembravano bastoncini)",
@@ -129,7 +130,7 @@
       "Sciabole, ancore e tridenti da avventuriero",
       "Menu e HUD come una pagina di manga"
     ],
-    "date": "2026-12-05T19:33:39.497Z"
+    "date": "2026-12-12T10:26:02.729Z"
   },
   "qlux": {
     "version": "1.4.4",
