@@ -164,14 +164,18 @@
     "date": "2026-12-12T10:25:41.455Z"
   },
   "qxd": {
-    "version": "1.0.1",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/qxd/QluxDomin1ck-1.0.1.jar.bin",
-    "sha256": "dfbad32c9ac440e1643d84b268444989e8c2447bdd9287e9d621ebe1848e76c5",
+    "version": "1.0.2",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/qxd/QluxDomin1ck-1.0.2.jar.bin",
+    "sha256": "61553623def88d1f320750d455a271af93eeb7d46b698a5bae40ad3f770706df",
     "enc": true,
     "pc": true,
-    "tipo": "fix",
-    "nuove": 1,
+    "tipo": "patch",
+    "nuove": 4,
     "changes": [
+      "10 spade HD nuove: Aurora, Moonlight, Inferno, Frostbite, Venom Fang, Royal Violet, Blood Moon, Sakura, Storm e Starlight, ognuna coi suoi effetti",
+      "8 cieli premium nuovi: Lunar Eclipse, Spiral Galaxy, Mirror Lake, Cyber Rain, Sakura Night, Thunder Storm, Lava Lamp e Dream Bubbles (piu' le versioni a colori)",
+      "5 fireball nuove (Aurora, Sakura, Frost, Blood Moon, Lunar Orb) e 3 perle nuove (Aurora, Sakura, Moon Eye)",
+      "Fix: avvio piu' sicuro su OneClient",
       "Sicurezza: la key si puo' chiudere e cambiare dall'owner in qualsiasi momento (vale subito su tutti i PC)",
       "Qlux x Domin1ck 1.0.0: la mod nuova per OneClient (Fabric 1.8.9), pulita e fatta da zero",
       "Mani HD stile Minecraft: spada nella destra e blocco nella sinistra (si scambiano quando prendi il blocco), con la tua skin",
@@ -186,7 +190,7 @@
       "Effetti di colpo, uccisione, atterraggio, aure sul bersaglio, scie e particelle; tutto lato client",
       "Funziona su OneClient e su Fabric 1.8.9 (provata col loader Ornithe come OneClient)"
     ],
-    "date": "2026-12-12T10:25:18.624Z"
+    "date": "2026-12-12T18:06:29.189Z"
   },
   "qxd-legacy": {
     "version": "1.0.1",
