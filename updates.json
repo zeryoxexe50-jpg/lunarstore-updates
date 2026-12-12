@@ -184,14 +184,15 @@
     "date": "2026-12-12T06:10:42.029Z"
   },
   "qxd-legacy": {
-    "version": "1.0.0",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/qxd-legacy/QluxDomin1ck-legacy-1.0.0.jar.bin",
-    "sha256": "9a42b82022c14e6e6f94c78357bc3714db535aa4d3f308bac9e5f7c2b50dd4c5",
+    "version": "1.0.1",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/qxd-legacy/QluxDomin1ck-legacy-1.0.1.jar.bin",
+    "sha256": "67b46fcee8014b2f968b7c75f0a2915b0502874c60ccc2735e3b26262ecb2970",
     "enc": true,
     "pc": true,
-    "tipo": "patch",
-    "nuove": 12,
+    "tipo": "fix",
+    "nuove": 1,
     "changes": [
+      "Sicurezza: la key si puo' chiudere e cambiare dall'owner in qualsiasi momento (vale subito su tutti i PC)",
       "Qlux x Domin1ck 1.0.0: la mod nuova per Legacy Fabric 1.8.9 (SKLauncher), pulita e fatta da zero",
       "Mani HD stile Minecraft: spada nella destra e blocco nella sinistra (si scambiano quando prendi il blocco), con la tua skin",
       "Guanti per le mani: Black, White, Qlux Violet e Domin1ck Mint con il polsino che brilla (oppure Smooth HD)",
@@ -205,6 +206,6 @@
       "Effetti di colpo, uccisione, atterraggio, aure sul bersaglio, scie e particelle; tutto lato client",
       "Versione per Legacy Fabric 1.8.9 (SKLauncher, MultiMC...): provata col loader Legacy Fabric"
     ],
-    "date": "2026-12-12T07:13:22.252Z"
+    "date": "2026-12-12T10:24:55.665Z"
   }
 }
