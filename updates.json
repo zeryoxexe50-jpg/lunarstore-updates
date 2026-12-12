@@ -160,14 +160,15 @@
     "date": "2026-12-05T17:20:53.546Z"
   },
   "qxd": {
-    "version": "1.0.0",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/qxd/QluxDomin1ck-1.0.0.jar.bin",
-    "sha256": "f1b4958af2572f7892a7a6f38c98cf3fbd570ef325250a087938ccb6436f9b44",
+    "version": "1.0.1",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/qxd/QluxDomin1ck-1.0.1.jar.bin",
+    "sha256": "dfbad32c9ac440e1643d84b268444989e8c2447bdd9287e9d621ebe1848e76c5",
     "enc": true,
     "pc": true,
-    "tipo": "patch",
-    "nuove": 12,
+    "tipo": "fix",
+    "nuove": 1,
     "changes": [
+      "Sicurezza: la key si puo' chiudere e cambiare dall'owner in qualsiasi momento (vale subito su tutti i PC)",
       "Qlux x Domin1ck 1.0.0: la mod nuova per OneClient (Fabric 1.8.9), pulita e fatta da zero",
       "Mani HD stile Minecraft: spada nella destra e blocco nella sinistra (si scambiano quando prendi il blocco), con la tua skin",
       "Guanti per le mani: Black, White, Qlux Violet e Domin1ck Mint con il polsino che brilla (oppure Smooth HD)",
@@ -181,7 +182,7 @@
       "Effetti di colpo, uccisione, atterraggio, aure sul bersaglio, scie e particelle; tutto lato client",
       "Funziona su OneClient e su Fabric 1.8.9 (provata col loader Ornithe come OneClient)"
     ],
-    "date": "2026-12-12T06:10:42.029Z"
+    "date": "2026-12-12T10:25:18.624Z"
   },
   "qxd-legacy": {
     "version": "1.0.1",
