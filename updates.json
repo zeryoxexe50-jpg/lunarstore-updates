@@ -1,13 +1,14 @@
 {
   "x1x4": {
-    "version": "20.0.0",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/x1x4/X1x4Mod-20.0.0.jar.bin",
-    "sha256": "23dc52fc74898d1257f96b9908cc4b469ca789ccfdf387484f1b837c75615807",
+    "version": "20.0.1",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-updates/main/mods/x1x4/X1x4Mod-20.0.1.jar.bin",
+    "sha256": "2e336943436bdec977d233e446afa05fd1c5c7cd285187f39bb333cf4bfafb93",
     "enc": true,
-    "pc": false,
-    "tipo": "patch",
-    "nuove": 18,
+    "pc": true,
+    "tipo": "fix",
+    "nuove": 1,
     "changes": [
+      "Sicurezza: la key si puo' chiudere e cambiare dall'owner in qualsiasi momento (vale subito su tutti i PC)",
       "X1X4 20.0.0: spade HD realistiche, animazioni lente e pesanti, oggetti da Bedwars in 3D, suoni e blocchi tutti nuovi",
       "24 spade HD realistiche con texture 256x256 dipinte come acciaio vero: spada lunga, vichinga, claymore, gladio, stocco, sciabola, katana e jian",
       "Acciaio lucido con riflesso del cielo, damasco a onde, lame nere brunite, hamon delle katane, incisioni, guardie incise, pelle e seta",
@@ -86,7 +87,7 @@
       "Spadoni demoniaci, lame spezzate e falci demoniache",
       "Menu e HUD demoniaci con rune e fiamme nere"
     ],
-    "date": "2026-12-12T01:01:10.162Z"
+    "date": "2026-12-12T10:24:05.274Z"
   },
   "sasi": {
     "version": "2.4.0",
